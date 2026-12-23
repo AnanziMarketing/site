@@ -1266,6 +1266,13 @@ function renderTourDetails() {
                         ${item.info}
                     </p>
 
+                    <p>
+                        ${item.tourDet}
+                    </p>
+
+                    <p>
+                        ${item.TourPackage}
+                    </p>
 
                     <p>
                        Download the full PDF flyer <a href="${item.pdf}" target="_blank"> <strong>HERE.</strong></a>
